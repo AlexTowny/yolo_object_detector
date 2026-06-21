@@ -21,7 +21,7 @@ pip install -r requirements.txt
 python -m service.main
 ```
 
-Откройте в браузере: [http://localhost:8000](http://localhost:8000)
+Откройте в браузере: [http://localhost:8008](http://localhost:8008)
 
 Для запуска веб-интерфейса в отдельном терминале:
 ```bash

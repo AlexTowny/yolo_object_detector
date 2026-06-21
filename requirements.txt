@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+streamlit
+pillow
+numpy
+pydantic
+sqlalchemy
+pytest
+requests
+pyyaml
+ultralytics
+opencv-python

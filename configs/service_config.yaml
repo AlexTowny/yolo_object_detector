@@ -1,0 +1,20 @@
+# Конфигурация API сервиса
+api:
+  host: "0.0.0.0"
+  port: 8000
+  reload: false
+  
+# Конфигурация базы данных
+database:
+  url: "sqlite:///./data/predictions.db"
+  
+# Конфигурация модели
+model:
+  path: "./models/yolo11n_t.pt"
+  config_path: "./models/model_config.json"
+  classes_path: "./models/classes.json"
+  
+# Пути к директориям
+paths:
+  uploads: "./uploads"
+  outputs: "./outputs"

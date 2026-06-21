@@ -1,0 +1,10 @@
+{
+  "model_name": "YOLO11n_object_detector",
+  "version": "1.0.0",
+  "architecture": "YOLO11n",
+  "input_shape": [320, 320, 3],
+  "num_classes": 4,
+  "classes": ["pedestrian", "people", "car", "bus"],
+  "training_date": "2026-06-20",
+  "description": "Предобученная модель YOLO11n для детекции объектов"
+}
